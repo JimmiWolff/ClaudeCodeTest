@@ -1,0 +1,22 @@
+[
+  {
+    "content": "Initialize Git repository in current directory",
+    "status": "completed",
+    "activeForm": "Initializing Git repository in current directory"
+  },
+  {
+    "content": "Create .gitignore file for the project",
+    "status": "completed",
+    "activeForm": "Creating .gitignore file for the project"
+  },
+  {
+    "content": "Add and commit initial files",
+    "status": "in_progress",
+    "activeForm": "Adding and committing initial files"
+  },
+  {
+    "content": "Check if GitHub CLI is available and help create remote repository",
+    "status": "pending",
+    "activeForm": "Checking if GitHub CLI is available and helping create remote repository"
+  }
+]
